@@ -21,8 +21,10 @@ const linkAction = () => {
 navLink.forEach((n) => n.addEventListener("click", linkAction));
 
 /*=============== ADD SHADOW HEADER ===============*/
-const scrollHeader = () => {
+const shadowHeader = () => {
   const header = document.getElementById("header");
+
+  console.log(header)
 
   this.scrollY >= 50
     ? header.classList.add("shadow-header")
