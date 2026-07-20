@@ -464,23 +464,23 @@ img {
 .menu__card {
   position: relative;
   display: grid;
-  row-gap: .5rem;
+  row-gap: 0.5rem;
   background-color: var(--container-color);
   box-shadow: var(--shadow-small);
-  padding: .5rem 1rem 1rem;
+  padding: 0.5rem 1rem 1rem;
   border-radius: 1.5rem;
-  transition: background-color .4s
+  transition: background-color 0.4s;
 }
 
 .menu__img {
   width: 100px;
   justify-self: center;
   filter: var(--shadow-img-small);
-  transition: transform .4s
+  transition: transform 0.4s;
 }
 
 .menu__card:hover .menu__img {
-  transform: translateY(-.25rem)
+  transform: translateY(-0.25rem);
 }
 
 .menu__name {
@@ -489,12 +489,12 @@ img {
 
 .menu__amount {
   font-size: var(--small-font-size);
-  margin-block: .25rem .5rem
+  margin-block: 0.25rem 0.5rem;
 }
 
 .menu__price {
   font-size: var(--h3-font-size);
-  color: var(--first-color)
+  color: var(--first-color);
 }
 
 .menu__button {
@@ -505,14 +505,110 @@ img {
   height: 32px;
   background-color: var(--first-color);
   box-shadow: 0 4px 8px var(--shadow-first-color);
-  border-radius: .75rem;
+  border-radius: 0.75rem;
   font-size: 1.5rem;
   color: var(--title-color);
-  cursor: pointer
-
-} 
+  cursor: pointer;
+}
 
 /*=============== REVIEWS ===============*/
+.reviews__container {
+  row-gap: 6rem;
+}
+
+.reviews__content {
+  display: grid;
+}
+
+.reviews__swiper {
+  margin-inline: initial; /* For swiper */
+  padding-bottom: 6rem;
+}
+
+.reviews__card {
+  display: grid;
+  row-gap: 1rem;
+}
+
+.reviews__profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 0.5rem;
+}
+
+.reviews__photo {
+  width: 60px;
+  border-radius: 50%;
+}
+
+.reviews__data {
+  display: grid;
+  row-gap: 0.25rem;
+}
+
+.reviews__name,
+.reviews__number {
+  font-size: var(--h3-font-size);
+}
+
+.reviews__stars {
+  display: flex;
+  column-gap: 0.25rem;
+}
+
+.reviews__stars i {
+  font-size: 1rem;
+  color: var(--first-color);
+}
+
+.reviews__comment {
+  position: relative;
+  width: 280px;
+  justify-self: center;
+  text-align: center;
+}
+
+.reviews__comment::before {
+  content: open-quote;
+  position: absolute;
+  left: -1rem;
+  top: -0.5rem;
+}
+
+.reviews__comment::after {
+  content: close-quote;
+  position: absolute;
+  right: -1rem;
+  bottom: -2rem;
+}
+
+.reviews__comment::before,
+.reviews__comment::after {
+  font-size: 2.5rem;
+  font-weight: var(--font-semi-bold);
+  color: var(--first-color);
+}
+
+.reviews__image {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  background: var(--gradient-color);
+  border-radius: 6rem;
+  justify-self: center;
+}
+
+.reviews__img {
+  width: 270px;
+  position: absolute;
+  bottom: 0;
+  left: 2rem;
+  right: 0;
+  margin: 0 auto;
+  mask-image: linear-gradient(var(--first-color) 80%, transparent 95%);
+  filter: var(--shadow-img-big);
+}
 
 /* Swiper class */
 
@@ -543,7 +639,6 @@ img {
     grid-template-columns: 180px;
     justify-content: center;
   }
-
 }
 
 /* for medium devices */
@@ -561,7 +656,6 @@ img {
     grid-template-columns: repeat(2, 180px);
     justify-content: center;
   }
-
 }
 
 @media screen and (min-width: 768px) {
@@ -575,8 +669,6 @@ img {
   }
 }
 
-
-
 /* For medium devices */
 @media screen and (min-width: 1150px) {
   .container {
@@ -588,7 +680,7 @@ img {
   }
 
   .section__title {
-    margin-bottom: 3.5rem 
+    margin-bottom: 3.5rem;
   }
 
   .section__subtitle {
@@ -685,7 +777,7 @@ img {
 
   .service__container {
     grid-template-columns: repeat(3, 280px);
-    column-gap: 10rem
+    column-gap: 10rem;
   }
 
   .service__img {
@@ -695,7 +787,7 @@ img {
 
   .menu__container {
     grid-template-columns: repeat(4, 260px);
-    row-gap: 2rem
+    row-gap: 2rem;
   }
 
   .menu__card {
@@ -714,7 +806,7 @@ img {
 
   .menu__amount {
     font-size: var(--normal-font-size);
-    margin-block: .5rem 1rem
+    margin-block: 0.5rem 1rem;
   }
 
   .menu__button {
@@ -725,7 +817,6 @@ img {
     border-radius: 1rem;
     font-size: 2rem;
   }
-
 }
 
 /* For large devices */
